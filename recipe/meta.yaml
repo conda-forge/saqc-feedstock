@@ -1,5 +1,5 @@
 {% set name = "saqc" %}
-{% set version = "2.10.0" %}
+{% set version = "2.10.1" %}
 {% set python_min = "3.13" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 837a86a35fd941c37496be98304e9e46d384fc86d1f5c9f3fbeddf52dc98c8c3
+  sha256: 405ed41be9251a37433d506c2a8a673da981a277a605d9a5900e06491bf7cf40
 
 build:
   noarch: python
